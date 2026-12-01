@@ -39,17 +39,17 @@ The [project page](https://stoatworks-labs.com/software/mynah/) has the download
 
 ## Download
 
-**[v1.6.1](https://github.com/stoatworks-labs/mynah/releases/tag/v1.6.1)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v1.7.0](https://github.com/stoatworks-labs/mynah/releases/tag/v1.7.0)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel), Apple Silicon, Intel</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`mynah-1.6.1-macos-universal.dmg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/mynah-1.6.1-macos-universal.dmg) | 8.9 MB |
-| Apple Silicon · .dmg disk image | [`Mynah_1.6.1_aarch64.dmg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah_1.6.1_aarch64.dmg) | 2.4 MB |
-| Intel · .dmg disk image | [`Mynah_1.6.1_x64.dmg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah_1.6.1_x64.dmg) | 2.5 MB |
-| Universal (Apple Silicon + Intel) · .pkg installer | [`mynah-1.6.1-macos-universal.pkg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/mynah-1.6.1-macos-universal.pkg) | 8.9 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`mynah-1.7.0-macos-universal.dmg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/mynah-1.7.0-macos-universal.dmg) | 9.0 MB |
+| Apple Silicon · .dmg disk image | [`Mynah_1.7.0_aarch64.dmg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah_1.7.0_aarch64.dmg) | 2.4 MB |
+| Intel · .dmg disk image | [`Mynah_1.7.0_x64.dmg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah_1.7.0_x64.dmg) | 2.6 MB |
+| Universal (Apple Silicon + Intel) · .pkg installer | [`mynah-1.7.0-macos-universal.pkg`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/mynah-1.7.0-macos-universal.pkg) | 9.0 MB |
 
 </details>
 
@@ -58,7 +58,7 @@ The [project page](https://stoatworks-labs.com/software/mynah/) has the download
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`Mynah_1.6.1_x64-setup.exe`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah_1.6.1_x64-setup.exe) | 2.1 MB |
+| x64 · .exe installer | [`Mynah_1.7.0_x64-setup.exe`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah_1.7.0_x64-setup.exe) | 2.2 MB |
 
 </details>
 
@@ -67,15 +67,15 @@ The [project page](https://stoatworks-labs.com/software/mynah/) has the download
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`Mynah_1.6.1_amd64.deb`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah_1.6.1_amd64.deb) | 3.0 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`Mynah-1.6.1-1.x86_64.rpm`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah-1.6.1-1.x86_64.rpm) | 3.0 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`Mynah_1.7.0_amd64.deb`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah_1.7.0_amd64.deb) | 3.0 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`Mynah-1.7.0-1.x86_64.rpm`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah-1.7.0-1.x86_64.rpm) | 3.0 MB |
 
 </details>
 
 Also in this release:
 
-- [`Mynah_1.6.1_aarch64.app.tar.gz`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah_1.6.1_aarch64.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 2.4 MB
-- [`Mynah_1.6.1_x64.app.tar.gz`](https://github.com/stoatworks-labs/mynah/releases/download/v1.6.1/Mynah_1.6.1_x64.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 2.5 MB
+- [`Mynah_1.7.0_aarch64.app.tar.gz`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah_1.7.0_aarch64.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 2.4 MB
+- [`Mynah_1.7.0_x64.app.tar.gz`](https://github.com/stoatworks-labs/mynah/releases/download/v1.7.0/Mynah_1.7.0_x64.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 2.5 MB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/mynah/releases](https://github.com/stoatworks-labs/mynah/releases).
 
