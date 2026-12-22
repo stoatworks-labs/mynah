@@ -178,7 +178,8 @@ selects it in both.
 ### The desktop app, if you want the simple answer
 
 Download it and it just works, on macOS, Windows and Linux, at about 5 MB. It talks
-to the switcher directly, with no browser sandbox in the way.
+to the switcher directly, with no browser sandbox in the way. macOS asks for Local Network
+access the first time it opens; without it, Mynah can't connect to a switcher.
 
 ```bash
 npm run desktop        # run it from a checkout

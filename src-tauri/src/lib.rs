@@ -46,6 +46,11 @@ pub fn run() {
         .plugin(tauri_plugin_opener::init())
         .setup(|app| {
             app.manage(Link::default());
+            // A refused permission looks just like a switcher that is not there.
+            permissions::check_at_launch(&[permissions::Request::new(
+                permissions::Permission::LocalNetwork,
+                "Without it, Mynah cannot connect to a switcher.",
+            )]);
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

@@ -154,6 +154,7 @@ That second one is the one that catches people on real hardware.
 
 | Symptom | Cause |
 | --- | --- |
+| **The desktop app won't connect to my switcher** | On macOS, check the app is on in System Settings > Privacy & Security > Local Network. It asks the first time it opens, and says so at every start if it's off. |
 | **The hosted copy will not connect to my switcher** | It cannot, and no setting will change that. Use the desktop app or self-host over http. |
 | **A command reported `empty memory`** | The slot is empty. The device answers silence; Mynah refuses to call that success. |
 | **Nothing reached air** | An unqualified Recall goes to preview. Add `Program`, or send a `Take`. |
